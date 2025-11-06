@@ -1,0 +1,101 @@
+/* Fonte moderna, leve e neutra */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body {
+    background-color: #272B33;
+    color: #F5F5F5;
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    margin: 25px 0;
+    font-size: 1.9rem;
+    font-weight: 600;
+}
+
+/* Input de busca */
+#busca {
+    width: 260px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background: #1d2026;
+    color: white;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 15px;
+}
+#busca:focus {
+    border-color: #00b894;
+}
+
+/* Container dos cards */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    padding: 20px;
+}
+
+/* Card */
+.card {
+    background-color: #3C3E44;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 240px;
+    cursor: pointer;
+    transition: transform .18s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Imagem do personagem */
+.card img {
+    width: 100%;
+    display: block;
+}
+
+/* Área de texto */
+.card-info {
+    padding: 12px;
+    text-align: left;
+}
+.card-info h3 {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: 600;
+}
+.card-info p {
+    margin: 2px 0;
+    font-size: 14px;
+    opacity: .85;
+}
+
+/* Controle de páginas */
+.paginacao {
+    margin-top: 10px;
+}
+.paginacao button {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 6px;
+    margin: 0 5px;
+    background: #00b894;
+    color: #0d0d0d;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .2s;
+}
+.paginacao button:hover {
+    background: #009f7a;
+}
+.paginacao button:disabled {
+    background: #666;
+    cursor: not-allowed;
+}
